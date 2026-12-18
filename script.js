@@ -1,9 +1,30 @@
 //complete this code
-class Animal {}
+class Animal {
+	constructor(species){
+		this.species=species
+	}
+	makeSound(){
+		console.log(`this animal makes a sound`)
+	}
+}
 
-class Dog extends Animal {}
+class Dog extends Animal {
+	constructor(species){
+	super.species
+	}
+	makeSound(){
+		console.log("Woof Woof")
+	}
 
-class Cat extends Animal {}
+}
+
+class Cat extends Animal {
+	constructor(species){
+	super.species
+	}
+	makeSound(){
+	console.log("Meow Meow")}
+}
 
 // Do not change the code below this line
 window.Animal = Animal;
