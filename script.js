@@ -10,7 +10,7 @@ class Animal {
 
 class Dog extends Animal {
 	constructor(species){
-	super.species
+	super(species)
 	}
 	makeSound(){
 		console.log("Woof Woof")
@@ -20,7 +20,7 @@ class Dog extends Animal {
 
 class Cat extends Animal {
 	constructor(species){
-	super.species
+	super(species)
 	}
 	makeSound(){
 	console.log("Meow Meow")}
